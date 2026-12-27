@@ -1,7 +1,7 @@
 {
   "version": "1.3.1",
-  "notes": "电脑端 v1.2.9：根据 20:38–20:43 真实运行日志，Gemini 原生实时翻译模型在连续中文视频/长语音上会复读（如“我也跟他说”“我也应该走一走”连续重复十余次）且原文转写明显劣化，已把电脑端默认链路恢复为“专用流式识别 gemini-3.5-transcribe-live + 快速翻译 gemini-3.5-flash-lite”，LiveLink 改为仅 SMS_USE_LIVE=1 实验开关。手机端维持 v1.3.1 语向/碎卡修复。",
-  "publishedAt": "2026-12-27T20:47:33+08:00",
+  "notes": "电脑端 v1.3.0：修复终稿改写覆盖实时原文（如“冷不冷”被改成“怎么样”），新增疑问/数字/否定终稿保护、卡片逐条校对重译、常驻音源/方向/链路状态与音量测试；设置主从开关、字幕区域下拉、检查更新状态化、术语表分栏校验；修正术语提示诱导中文译文夹杂印尼语词，补充中印尼双向回归脚本。手机端维持 v1.3.1。",
+  "publishedAt": "2026-12-27T23:34:17+08:00",
   "android": {
     "version": "1.3.1",
     "versionCode": 23,
@@ -11,26 +11,26 @@
     "notes": "修复双会话语向漂移/回声碎卡：按汉字/拉丁字母判定实际说话语种，只接受对应目标会话的输入转写与另一路译文；过滤非目标文字的回声输出；忽略单路 turnComplete，按 2 秒静音整句收尾；语音方向切换时才另起新卡。"
   },
   "desktop": {
-    "version": "1.2.9",
-    "notes": "恢复为专用流式识别 + 快速翻译默认链路（日志实测 Gemini 原生实时翻译在连续中文场景会复读、转写劣化）；修复短句被模型当指令回复，后台自动更新与静默替换保持。",
+    "version": "1.3.0",
+    "notes": "准确性：终稿改写保护（丢失疑问/数字/否定时保留实时原文并标注校对）；卡片逐条校对重译；术语提示按目标语种双向注入，拦截中文译文夹杂印尼语词。界面：增大原文与设置说明字号和对比度；常驻音源/方向/连接或备用状态；音量测试与播报试听。设置：播报/屏幕翻译主从启用关系；字幕区域下拉与状态；检查更新状态化；术语表分栏编辑、格式校验、单条校验/重试与生效链路说明。",
     "files": [
       {
         "path": "SMS同声传译.exe",
-        "url": "https://envs.sh/9Kh7JtYI.exe",
-        "sha256": "9286ff6457d60720eadeec6fd751d0f89ebc0cd7c42e8333a57701d95800e70b",
-        "size": 9933792
+        "url": "https://envs.sh/Xpc2mmDU.exe",
+        "sha256": "e5d8b926faef4b67aa0646365e778ad7936942b6d493775a34c8195431969890",
+        "size": 9945313
       },
       {
         "path": "_internal/base_library.zip",
-        "url": "https://files.catbox.moe/1491kx.zip",
-        "sha256": "f0694e380de3569ffbb0a81f9676c86ceffa0638c60421144fbc7077bc8592fa",
+        "url": "https://files.catbox.moe/zpm7dg.zip",
+        "sha256": "f1fa9b1a1744d214c8979ccd85600fcf0d822f3005e050901f6c8414863bbab0",
         "size": 1409453
       },
       {
         "path": "_internal/ui.html",
-        "url": "https://files.catbox.moe/xh03ow.html",
-        "sha256": "e22e37741cd737aaf1b71ca05e8cadaee03894bc405fd4adc6af42ba13083036",
-        "size": 67093
+        "url": "https://files.catbox.moe/e07n73.html",
+        "sha256": "a0be9646e28a6a68cf6d655abff74b50ba32cbe773127dbef1f45f466f11174d",
+        "size": 95874
       }
     ]
   }
