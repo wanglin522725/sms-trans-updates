@@ -1,14 +1,14 @@
 {
-  "version": "1.2.9",
-  "notes": "手机端 v1.2.9：接入官方实时转写语言提示与 VAD 参数，从识别端减少半句切断和印尼语误判；保留 v1.2.8 的跨卡片续接、修订去重与标签兜底。电脑端 1.2.7 自动更新保持不变。",
-  "publishedAt": "2026-12-27T15:46:00+08:00",
+  "version": "1.3.0",
+  "notes": "手机端 v1.3.0：手机同传主链路升级为 gemini-3.5-live-translate-preview 双会话原生流式同传（单 WebSocket 会话边听边出原文与译文，整句原地刷新成一张卡，按说话人语向自动切换 zh↔id，不再经过旧“识别 final→整句 REST 翻译”链路，避免半句切卡、修订重卡与印地语误判）。电脑端 1.2.7 自动更新保持不变。",
+  "publishedAt": "2026-12-27T17:01:48+08:00",
   "android": {
-    "version": "1.2.9",
-    "versionCode": 21,
-    "apk": "https://files.catbox.moe/9co00u.apk",
-    "sha256": "e0a0dd244d6739734a9f5058fb2cbbe89df382ff9cece08dd37e226d7da10cd3",
-    "size": 320351,
-    "notes": "按 Google 官方实时转写配置加入 languageCodes（普通话简体 cmn-Hans-CN / 印尼语 id-ID）与 automaticActivityDetection（silenceDurationMs 900、prefixPaddingMs 300、起止灵敏度 LOW），并保留 v1.2.8 跨卡片续接合并、修订去重、语种标签兜底。"
+    "version": "1.3.0",
+    "versionCode": 22,
+    "apk": "https://files.catbox.moe/vnonud.apk",
+    "sha256": "add25ac4a1c6907715f2a29b6bac3e55c4b399a2fe6ddc3c8bc64f5a221894a3",
+    "size": 320352,
+    "notes": "接入 gemini-3.5-live-translate-preview 双目标语言并行会话流式同传：原文与译文增量边到边刷新同一张卡，2 秒静默自动收句并固定音色播报；中文简体规范化；悬浮字幕旧链路保留不变。"
   },
   "desktop": {
     "version": "1.2.7",
