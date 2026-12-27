@@ -1,12 +1,12 @@
 {
   "version": "1.2.7",
   "notes": "电脑端与手机端新增应用内自动更新；手机端修复一句话被切成两段与短句被模型当指令回复的问题。",
-  "publishedAt": "2026-12-27T15:05:00+08:00",
+  "publishedAt": "2026-12-27T15:10:00+08:00",
   "android": {
     "version": "1.2.7",
     "versionCode": 19,
-    "apk": "https://files.catbox.moe/sm27ag.apk",
-    "sha256": "e43ff61105a9c015716ee1536831f580db6951472faa120fdfc90c41c93a42ca",
+    "apk": "https://files.catbox.moe/7bclqn.apk",
+    "sha256": "4125395cf3c3bff55f98be5aca62dbc12ee5ede59fb8099bdaa212d4d3643a4a",
     "size": 316258,
     "notes": "新增应用内检查更新、下载校验与调起系统安装器覆盖安装（保留数据）；修复一句话被切成两段；过滤模型元回复。"
   },
@@ -16,14 +16,14 @@
     "files": [
       {
         "path": "SMS同声传译.exe",
-        "url": "https://files.catbox.moe/o734p4",
-        "sha256": "3fede31af5bd1c254721d5b6f2763f05577f5e5e461d57c70901650c0ae2c776",
-        "size": 9932809
+        "url": "https://envs.sh/vAKmvIT4.bin",
+        "sha256": "f553005d095a22c29900640183a9607a0c3b87cda2cb36cf649775baab3aadb3",
+        "size": 9932810
       },
       {
         "path": "_internal/base_library.zip",
-        "url": "https://files.catbox.moe/cn58hy.zip",
-        "sha256": "a1428eb701e542515e5c82c59c17057122c8eb2dec8aec644f59c20953ee499e",
+        "url": "https://files.catbox.moe/eeqzy0.zip",
+        "sha256": "0687133ce4470278a9d5d4dd4b4c8039f863a20804874a507c91ae303fb71965",
         "size": 1409453
       },
       {
