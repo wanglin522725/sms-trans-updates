@@ -1,14 +1,14 @@
 {
-  "version": "1.2.8",
-  "notes": "手机端 v1.2.8：修复一句话被切成两段、同一句修订重复成两张卡、中文⇄印尼语场景误出印地语标签；电脑端 1.2.7 自动更新保持不变。",
-  "publishedAt": "2026-12-27T15:26:00+08:00",
+  "version": "1.2.9",
+  "notes": "手机端 v1.2.9：接入官方实时转写语言提示与 VAD 参数，从识别端减少半句切断和印尼语误判；保留 v1.2.8 的跨卡片续接、修订去重与标签兜底。电脑端 1.2.7 自动更新保持不变。",
+  "publishedAt": "2026-12-27T15:46:00+08:00",
   "android": {
-    "version": "1.2.8",
-    "versionCode": 20,
-    "apk": "https://files.catbox.moe/7abp4n.apk",
-    "sha256": "02830b07940292853c0d3906a5f5c8d791b5b7e9ef5552bde6d712757d228822",
-    "size": 316256,
-    "notes": "修复一句话被切成两段（跨卡片自动续接合并重译）、同一句修订版重复成两张卡（原地更新去重）、印尼语被误判成印地语（按当前语言对强约束识别并纠正标签）；沿用应用内自动更新，无需重装。"
+    "version": "1.2.9",
+    "versionCode": 21,
+    "apk": "https://files.catbox.moe/9co00u.apk",
+    "sha256": "e0a0dd244d6739734a9f5058fb2cbbe89df382ff9cece08dd37e226d7da10cd3",
+    "size": 320351,
+    "notes": "按 Google 官方实时转写配置加入 languageCodes（普通话简体 cmn-Hans-CN / 印尼语 id-ID）与 automaticActivityDetection（silenceDurationMs 900、prefixPaddingMs 300、起止灵敏度 LOW），并保留 v1.2.8 跨卡片续接合并、修订去重、语种标签兜底。"
   },
   "desktop": {
     "version": "1.2.7",
