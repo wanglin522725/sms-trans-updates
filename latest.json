@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
-  "notes": "桌面端 v1.4.2（PC 专属布局）：左侧固定导航栏 + 右侧宽屏工作台，首页改为桌面分栏（主同传入口 + 快捷入口 + 底部四模块），同传工作台与输入翻译适配桌面窗口；保留自动判向、固定音色播报、悬浮字幕、屏幕/视频伴音、术语库、原生剪贴板复制及端口冲突修复等全部真实功能。手机端 v1.4.0 保持不变。",
-  "publishedAt": "2027-01-02T12:51:06+08:00",
+  "version": "1.4.3",
+  "notes": "桌面端 v1.4.3（Desktop Studio）：桌面端专属视觉与交互升级——玻璃质感左侧导航栏（Alt 1-4 快捷键）、首页主同传舞台卡片（动态声波、实时语言对）、双快捷卡与四模块；输入翻译增加字数统计、一键清空与 Ctrl+Enter 按键提示；同传/翻译工作台细节、设置抽屉与滚动条精修；修复清空后旧译文回写。保留自动判向、固定音色播报、悬浮字幕、屏幕/视频伴音、术语库、原生剪贴板复制与端口冲突修复等全部真实功能。手机端 v1.4.0 保持不变。",
+  "publishedAt": "2027-01-02T15:52:18+08:00",
   "android": {
     "version": "1.4.0",
     "versionCode": 30,
@@ -11,26 +11,26 @@
     "notes": "消费级浅色首页与场景卡片；底部首页/同传/我的三栏；新增输入翻译与我的页；同声传译/屏幕文字翻译/视频声音翻译/面对面同传/术语库入口均为真实功能；原有设置与同传控制台完整保留。"
   },
   "desktop": {
-    "version": "1.4.2",
-    "notes": "PC 专属布局：左侧固定导航栏，右侧为桌面工作台首页；同传工作台采用紧凑左侧控制台 + 宽屏对话记录，输入翻译为双栏文本工作区；保留自动判向、固定音色、悬浮字幕、屏幕翻译、视频伴音、术语库与原生剪贴板复制。",
+    "version": "1.4.3",
+    "notes": "Desktop Studio 桌面端专属重做：玻璃侧栏 + Alt 1-4 快捷键、主同传舞台卡与动态声波、快捷卡与四模块；输入翻译字数统计/清空/Ctrl+Enter，清空后旧响应不回写；设置抽屉与滚动条精修；全部真实功能保留。",
     "files": [
       {
         "path": "SMS同声传译.exe",
-        "url": "https://aka.doubaocdn.com/s/EwqNHIbXlX",
-        "sha256": "2626efb73d10d1ec759bc58a0f8c9fa21a72ed916e006bed388538a86f5b1c34",
+        "url": "https://aka.doubaocdn.com/s/srLiuTGGK2",
+        "sha256": "41082972eebaa4d23d081b59c488bafb4c9b1004d28082abd2da75f0ec10ed0f",
         "size": 9947982
       },
       {
         "path": "_internal/base_library.zip",
-        "url": "https://aka.doubaocdn.com/s/IlKU8Xcv2W",
-        "sha256": "7a905c22c10746e4d577df9d21d9052539639db4fefabf9998ac3998d59e5719",
+        "url": "https://aka.doubaocdn.com/s/UoCPoWF5YU",
+        "sha256": "0d1ad9c802763c593e4b55de8aaf355cbdb91c148cf2ec764946e435befdaa6c",
         "size": 1409453
       },
       {
         "path": "_internal/ui.html",
-        "url": "https://aka.doubaocdn.com/s/3WYlZpZhkw",
-        "sha256": "0edd96a71d73a609fe2eae522d7fa2e70424a966d8cf7eef6e14e80ce9470185",
-        "size": 145654
+        "url": "https://aka.doubaocdn.com/s/nZoQMKUNDQ",
+        "sha256": "6f8a3e353ef20c6d99949bab35965bd57e3d5c85967c795c3af8378734d62ff7",
+        "size": 178738
       }
     ]
   }
