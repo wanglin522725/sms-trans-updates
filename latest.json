@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "notes": "桌面端 v1.4.1（真机验证后修复）：1) 启动端口冲突修复：旧版实例占用固定本地端口时自动改用空闲端口，避免新窗口误载旧版页面；2) 输入翻译改为直接走 AI 翻译（短句不再走极速轻通道），修复“请把合同发给我”等正常短句被误判为模型元回复而翻译失败的问题，并把“索要待译文本”检测限定在文本/材料/翻译语境；3) 输入翻译新增原生系统剪贴板复制，复制译文不再依赖 WebView 焦点；4) 翻译失败时清空旧译文。手机端 v1.4.0 保持不变。",
-  "publishedAt": "2027-01-02T12:27:27+08:00",
+  "version": "1.4.2",
+  "notes": "桌面端 v1.4.2（PC 专属布局）：左侧固定导航栏 + 右侧宽屏工作台，首页改为桌面分栏（主同传入口 + 快捷入口 + 底部四模块），同传工作台与输入翻译适配桌面窗口；保留自动判向、固定音色播报、悬浮字幕、屏幕/视频伴音、术语库、原生剪贴板复制及端口冲突修复等全部真实功能。手机端 v1.4.0 保持不变。",
+  "publishedAt": "2027-01-02T12:51:06+08:00",
   "android": {
     "version": "1.4.0",
     "versionCode": 30,
@@ -11,26 +11,26 @@
     "notes": "消费级浅色首页与场景卡片；底部首页/同传/我的三栏；新增输入翻译与我的页；同声传译/屏幕文字翻译/视频声音翻译/面对面同传/术语库入口均为真实功能；原有设置与同传控制台完整保留。"
   },
   "desktop": {
-    "version": "1.4.1",
-    "notes": "消费级浅色首页与渐变场景卡片；顶部胶囊导航；输入翻译直接走 AI 翻译并显示源语言/通道/耗时；修复正常短句被误判元回复、复制译文依赖窗口焦点、与旧实例同时启动时误载旧页面；失败时清空旧译文。",
+    "version": "1.4.2",
+    "notes": "PC 专属布局：左侧固定导航栏，右侧为桌面工作台首页；同传工作台采用紧凑左侧控制台 + 宽屏对话记录，输入翻译为双栏文本工作区；保留自动判向、固定音色、悬浮字幕、屏幕翻译、视频伴音、术语库与原生剪贴板复制。",
     "files": [
       {
         "path": "SMS同声传译.exe",
-        "url": "https://aka.doubaocdn.com/s/mUmm2a0nv8",
-        "sha256": "5f547f05bbfd46155ed707b805a3d92b725d98326cbea755c70e534f39b566c0",
+        "url": "https://aka.doubaocdn.com/s/EwqNHIbXlX",
+        "sha256": "2626efb73d10d1ec759bc58a0f8c9fa21a72ed916e006bed388538a86f5b1c34",
         "size": 9947982
       },
       {
         "path": "_internal/base_library.zip",
-        "url": "https://aka.doubaocdn.com/s/dvMf8DUAJb",
-        "sha256": "78cca5f5ea1d788c7f4a6fe980dafb286f641d45948bafad19e151ca34eef8f0",
+        "url": "https://aka.doubaocdn.com/s/IlKU8Xcv2W",
+        "sha256": "7a905c22c10746e4d577df9d21d9052539639db4fefabf9998ac3998d59e5719",
         "size": 1409453
       },
       {
         "path": "_internal/ui.html",
-        "url": "https://aka.doubaocdn.com/s/ZsZDAGz0QI",
-        "sha256": "c08a0dce27677b5d2ad2d2a03475a51f8b3e3761c5ad2bd9ec2140926d194106",
-        "size": 129115
+        "url": "https://aka.doubaocdn.com/s/3WYlZpZhkw",
+        "sha256": "0edd96a71d73a609fe2eae522d7fa2e70424a966d8cf7eef6e14e80ce9470185",
+        "size": 145654
       }
     ]
   }
